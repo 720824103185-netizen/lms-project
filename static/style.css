@@ -1,0 +1,54 @@
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #0f4c75, #3282b8);
+  font-family: Arial;
+  color: white;
+  text-align: center;
+}
+
+.portal-title {
+  margin: 20px;
+}
+
+.card {
+  background: white;
+  color: black;
+  width: 320px;
+  margin: auto;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.form-box {
+  display: flex;
+  flex-direction: column;
+}
+
+input, select, button {
+  margin: 8px 0;
+  padding: 8px;
+}
+
+.password-box {
+  position: relative;
+}
+
+.eye {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  cursor: pointer;
+}
+.file-card {
+  background: #f2f2f2;
+  color: black;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.file-card:hover {
+  background: #e0e0e0;
+}

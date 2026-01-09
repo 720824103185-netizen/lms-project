@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Vishnu's Learning Portal</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1 class="portal-title">Vishnu's Learning Portal</h1>
+
+<div class="card">
+
+  <div class="auth-buttons">
+    <button onclick="showLogin()">Login</button>
+    <button onclick="showRegister()">Register</button>
+  </div>
+
+  <!-- LOGIN -->
+  <div id="loginBox" class="form-box">
+    <input id="loginPhone" placeholder="Phone Number">
+    <div class="password-box">
+      <input id="loginPassword" type="password" placeholder="Password">
+      <span class="eye" onclick="togglePassword('loginPassword', this)">👁</span>
+    </div>
+    <button onclick="login()">Login</button>
+  </div>
+
+  <!-- REGISTER -->
+  <div id="registerBox" class="form-box" style="display:none;">
+    <input id="regName" placeholder="Full Name">
+    <input id="regPhone" placeholder="Phone Number">
+    <div class="password-box">
+      <input id="regPassword" type="password" placeholder="Password">
+      <span class="eye" onclick="togglePassword('regPassword', this)">👁</span>
+    </div>
+    <select id="regRole">
+      <option value="student">Student</option>
+      <option value="teacher">Teacher</option>
+    </select>
+    <button onclick="register()">Register</button>
+  </div>
+</div>
+
+<!-- TEACHER -->
+<div id="teacherDashboard" style="display:none;">
+  <h2 id="teacherWelcome"></h2>
+  <input id="courseName" placeholder="Course Name">
+  <button onclick="addCourse()">Add Course</button>
+  <ul id="courseList"></ul>
+
+  <h3>Upload File</h3>
+
+<select id="uploadCourse"></select>
+<input type="text" id="fileNote" placeholder="File description (eg: Python basics)">
+<input type="file" id="courseFile">
+<button onclick="uploadFile()">Upload</button>
+
+  <button onclick="logout()">Logout</button>
+</div>
+
+<!-- STUDENT -->
+<div id="studentDashboard" style="display:none;">
+  <h2 id="studentWelcome"></h2>
+  <ul id="availableCourses"></ul>
+  <h3>My Courses</h3>
+  <ul id="myCourses"></ul>
+  <div id="courseFiles"></div>
+  <button onclick="logout()">Logout</button>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
